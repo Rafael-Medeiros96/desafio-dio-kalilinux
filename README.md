@@ -19,4 +19,15 @@ Este são os passos que realizei:
 <img width="705" height="164" alt="image" src="https://github.com/user-attachments/assets/b37be601-e6d7-48cd-99d5-38457b1e1239" />
 
 
-4 - Na primeira tentativa de ataque do FTP
+4 - Na primeira tentativa de ataque do FTP , acessei a pasta com o wordlist do FTP e executei o comando utilizando o medusa, para descobrir o usuário e senha do FTP:
+
+<img width="1368" height="856" alt="image" src="https://github.com/user-attachments/assets/602dd87d-559a-485e-b8e4-d724c754e1bd" />
+
+
+5 - Logo após descobrir as credenciais do FTP, utilizei o hydra para verificar as credenciais do servidor web na porta 80 do host, do portal de acesso do dvwa:
+
+<img width="1676" height="317" alt="image" src="https://github.com/user-attachments/assets/e72c6e2d-1cff-457a-9279-e7801be7efbb" />
+
+<img width="1919" height="918" alt="image" src="https://github.com/user-attachments/assets/8d7fce99-44ba-4872-a78a-3353a9c74259" />
+
+<img width="1919" height="924" alt="image" src="https://github.com/user-attachments/assets/31266882-93a9-41ea-8d33-431c48f7da8e" />
