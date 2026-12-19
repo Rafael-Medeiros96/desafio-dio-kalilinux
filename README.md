@@ -36,8 +36,8 @@ Este são os passos que realizei:
 
 <img width="561" height="856" alt="image" src="https://github.com/user-attachments/assets/9c9de5c3-f9a8-4bb0-a3da-d151bb2fd58a" />
 
-<img width="1327" height="688" alt="image" src="https://github.com/user-attachments/assets/b2b36d91-65a2-4c6a-9136-01010dff1bde" />
+<img width="474" height="814" alt="image" src="https://github.com/user-attachments/assets/f74aeed6-e186-4fc1-b72b-220976930d22" />
 
 <img width="1384" height="107" alt="image" src="https://github.com/user-attachments/assets/d8a121dd-fdfd-4604-b4ce-489902228ee7" />
 
-<img width="474" height="814" alt="image" src="https://github.com/user-attachments/assets/f74aeed6-e186-4fc1-b72b-220976930d22" />
+<img width="1327" height="688" alt="image" src="https://github.com/user-attachments/assets/b2b36d91-65a2-4c6a-9136-01010dff1bde" />
