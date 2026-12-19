@@ -31,3 +31,12 @@ Este são os passos que realizei:
 <img width="1919" height="918" alt="image" src="https://github.com/user-attachments/assets/8d7fce99-44ba-4872-a78a-3353a9c74259" />
 
 <img width="1919" height="924" alt="image" src="https://github.com/user-attachments/assets/31266882-93a9-41ea-8d33-431c48f7da8e" />
+
+6 - No ultimo ataque, para descobrir a credencial de acesso do usuário SMB, foi utilizado as ferramentas enum4linux-ng e o clássico medusa, utilizando a técnica de Password Spraying:
+
+<img width="561" height="856" alt="image" src="https://github.com/user-attachments/assets/9c9de5c3-f9a8-4bb0-a3da-d151bb2fd58a" />
+
+<img width="1384" height="107" alt="image" src="https://github.com/user-attachments/assets/d8a121dd-fdfd-4604-b4ce-489902228ee7" />
+
+<img width="474" height="814" alt="image" src="https://github.com/user-attachments/assets/f74aeed6-e186-4fc1-b72b-220976930d22" />
+
